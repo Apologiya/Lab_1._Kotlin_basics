@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5b883598-3213-47b1-a792-031650ebb877" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EduFeatureManager">{}</component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/Absence of Semicolons/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/Absence of Semicolons/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/Combined Task - Basic Syntax/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/Combined Task - Basic Syntax/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/Declaring a Mutable Variable (var)/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/Declaring a Mutable Variable (var)/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/Declaring an Immutable Variable (val)/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/Declaring an Immutable Variable (val)/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/Everything is an Object/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/Everything is an Object/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/String Templates - Expressions/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/String Templates - Expressions/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/String Templates - Object Properties/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/String Templates - Object Properties/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/String Templates - Variables/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/String Templates - Variables/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/Type Inference/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/Type Inference/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/Type Safety/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Basic Syntax/Type Safety/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Collection Call Chains/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Collection Call Chains/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Combined Task - Collections and Extensions/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Combined Task - Collections and Extensions/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Extension Functions for Collections/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Extension Functions for Collections/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Extension Functions/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Extension Functions/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Filtering Collections (filter)/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Filtering Collections (filter)/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Immutable Collections (List)/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Immutable Collections (List)/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Iteration using forEach/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Iteration using forEach/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Mutable Collections (MutableList)/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Mutable Collections (MutableList)/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Safe Collection Type Casting/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Safe Collection Type Casting/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Transforming Collections (map)/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Collections and Extension Functions/Transforming Collections (map)/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/Absence of Ternary Operator/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/Absence of Ternary Operator/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/Basic when as a switch replacement/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/Basic when as a switch replacement/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/Combined Task - Control Flow/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/Combined Task - Control Flow/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/Reverse Iteration with downTo/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/Reverse Iteration with downTo/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/for Loop and Basic Ranges/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/for Loop and Basic Ranges/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/for Loop with until and step/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/for Loop with until and step/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/if as an Expression/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/if as an Expression/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/when as an Expression/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/when as an Expression/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/when with Ranges (in)/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/when with Ranges (in)/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/when with Type Checking (is)/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Control Flow/when with Type Checking (is)/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/Basic Function Declaration/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/Basic Function Declaration/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/Combined Task - Functions/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/Combined Task - Functions/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/Default Parameters/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/Default Parameters/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/Function with Arguments/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/Function with Arguments/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/Multiple Default Parameters/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/Multiple Default Parameters/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/Named Arguments and Default Parameters/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/Named Arguments and Default Parameters/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/Named Arguments/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/Named Arguments/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/Replacing Method Overloading/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/Replacing Method Overloading/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/Single-Expression Functions/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/Single-Expression Functions/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/if in Single-Expression Functions/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Functions/if in Single-Expression Functions/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Accessing Context via this/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Accessing Context via this/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Building Nested Tree Structures/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Building Nested Tree Structures/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Calling Methods on the it Parameter/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Calling Methods on the it Parameter/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Changing the Order of Arguments/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Changing the Order of Arguments/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Combining Named Arguments and Trailing Lambdas/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Combining Named Arguments and Trailing Lambdas/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Concept Synthesis - Extension Properties and Named Arguments/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Concept Synthesis - Extension Properties and Named Arguments/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Concept Synthesis - Named Arguments and Trailing Lambdas/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Concept Synthesis - Named Arguments and Trailing Lambdas/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Concept Synthesis - Scopes and Trailing Lambdas/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Concept Synthesis - Scopes and Trailing Lambdas/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Default Parameters Instead of Method Overloading/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Default Parameters Instead of Method Overloading/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Extension Properties for Numbers/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Extension Properties for Numbers/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Extension Properties for Other Types/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Extension Properties for Other Types/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Final Boss - Mini-Framework/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Final Boss - Mini-Framework/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Function Literals with Receiver (Scope)/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Function Literals with Receiver (Scope)/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Method Isolation via Different Scopes/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Method Isolation via Different Scopes/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Named Arguments as an Alternative to the Builder Pattern/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Named Arguments as an Alternative to the Builder Pattern/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Object Instantiation Without the new Keyword/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Object Instantiation Without the new Keyword/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Omitting Parentheses Completely/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Omitting Parentheses Completely/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/The Implicit it Parameter/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/The Implicit it Parameter/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Top-Level Functions and PascalCase Convention/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Top-Level Functions and PascalCase Convention/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Trailing Lambdas/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Kotlin Syntax for Jetpack Compose/Trailing Lambdas/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/Classes and Primary Constructor/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/Classes and Primary Constructor/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/Combined Task - Object-Oriented Programming/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/Combined Task - Object-Oriented Programming/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/Custom Setter and Backing Field/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/Custom Setter and Backing Field/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/Data Classes/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/Data Classes/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/Initialization Block (init)/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/Initialization Block (init)/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/Properties and Custom Getter/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/Properties and Custom Getter/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/Sealed Classes/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/Sealed Classes/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/Secondary Constructor/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/Secondary Constructor/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/The copy Method in Data Classes/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/The copy Method in Data Classes/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/Working with Sealed Classes and when/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Object-Oriented Programming in Kotlin/Working with Sealed Classes and when/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Combined Task - Null Safety/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Combined Task - Null Safety/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Combining Safe Call and Elvis Operators/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Combining Safe Call and Elvis Operators/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Elvis Operator for Throwing Exceptions/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Elvis Operator for Throwing Exceptions/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Elvis Operator/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Elvis Operator/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Non-Nullable Types/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Non-Nullable Types/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Not-Null Assertion Operator/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Not-Null Assertion Operator/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Nullable Types/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Nullable Types/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Safe Call Chains/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Safe Call Chains/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Safe Call Operator/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Safe Call Operator/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Smart Casts/src/Task.kt" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Type System and Null Safety/Smart Casts/test/Tests.kt" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="3BVEGN71pgNE9QPXWlc5dJrJh4H" />
+  <component name="ProjectReloadState">
+    <option name="STATE" value="1" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Edu.IsLocalCourse&quot;: &quot;true&quot;,
+    &quot;Edu.LearningObjectsStorageType&quot;: &quot;SQLite&quot;,
+    &quot;Edu.Yaml.Migrate&quot;: &quot;true&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Basic_Syntax-Absence_of_Semicolons.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Basic_Syntax-Combined_Task_-_Basic_Syntax.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Basic_Syntax-Declaring_a_Mutable_Variable__var_.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Basic_Syntax-Declaring_an_Immutable_Variable__val_.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Basic_Syntax-Everything_is_an_Object.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Basic_Syntax-String_Templates_-_Expressions.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Basic_Syntax-String_Templates_-_Object_Properties.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Basic_Syntax-String_Templates_-_Variables.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Basic_Syntax-Type_Inference.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Basic_Syntax-Type_Safety.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Collections_and_Extension_Functions-Collection_Call_Chains.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Collections_and_Extension_Functions-Combined_Task_-_Collections_and_Extensions.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Collections_and_Extension_Functions-Extension_Functions.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Collections_and_Extension_Functions-Extension_Functions_for_Collections.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Collections_and_Extension_Functions-Filtering_Collections__filter_.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Collections_and_Extension_Functions-Immutable_Collections__List_.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Collections_and_Extension_Functions-Iteration_using_forEach.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Collections_and_Extension_Functions-Mutable_Collections__MutableList_.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Collections_and_Extension_Functions-Safe_Collection_Type_Casting.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Collections_and_Extension_Functions-Transforming_Collections__map_.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Control_Flow-Absence_of_Ternary_Operator.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Control_Flow-Basic_when_as_a_switch_replacement.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Control_Flow-Combined_Task_-_Control_Flow.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Control_Flow-Reverse_Iteration_with_downTo.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Control_Flow-for_Loop_and_Basic_Ranges.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Control_Flow-for_Loop_with_until_and_step.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Control_Flow-if_as_an_Expression.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Control_Flow-when_as_an_Expression.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Control_Flow-when_with_Ranges__in_.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Control_Flow-when_with_Type_Checking__is_.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Functions-Basic_Function_Declaration.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Functions-Combined_Task_-_Functions.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Functions-Default_Parameters.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Functions-Function_with_Arguments.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Functions-Multiple_Default_Parameters.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Functions-Named_Arguments.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Functions-Named_Arguments_and_Default_Parameters.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Functions-Replacing_Method_Overloading.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Functions-Single-Expression_Functions.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Functions-if_in_Single-Expression_Functions.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Accessing_Context_via_this.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Building_Nested_Tree_Structures.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Calling_Methods_on_the_it_Parameter.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Changing_the_Order_of_Arguments.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Combining_Named_Arguments_and_Trailing_Lambdas.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Concept_Synthesis_-_Extension_Properties_and_Named_Arguments.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Concept_Synthesis_-_Named_Arguments_and_Trailing_Lambdas.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Concept_Synthesis_-_Scopes_and_Trailing_Lambdas.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Default_Parameters_Instead_of_Method_Overloading.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Extension_Properties_for_Numbers.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Extension_Properties_for_Other_Types.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Final_Boss_-_Mini-Framework.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Function_Literals_with_Receiver__Scope_.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Method_Isolation_via_Different_Scopes.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Named_Arguments_as_an_Alternative_to_the_Builder_Pattern.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Object_Instantiation_Without_the_new_Keyword.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Omitting_Parentheses_Completely.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-The_Implicit_it_Parameter.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Top-Level_Functions_and_PascalCase_Convention.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Kotlin_Syntax_for_Jetpack_Compose-Trailing_Lambdas.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Object-Oriented_Programming_in_Kotlin-Classes_and_Primary_Constructor.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Object-Oriented_Programming_in_Kotlin-Combined_Task_-_Object-Oriented_Programming.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Object-Oriented_Programming_in_Kotlin-Custom_Setter_and_Backing_Field.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Object-Oriented_Programming_in_Kotlin-Data_Classes.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Object-Oriented_Programming_in_Kotlin-Initialization_Block__init_.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Object-Oriented_Programming_in_Kotlin-Properties_and_Custom_Getter.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Object-Oriented_Programming_in_Kotlin-Sealed_Classes.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Object-Oriented_Programming_in_Kotlin-Secondary_Constructor.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Object-Oriented_Programming_in_Kotlin-The_copy_Method_in_Data_Classes.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Object-Oriented_Programming_in_Kotlin-Working_with_Sealed_Classes_and_when.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Type_System_and_Null_Safety-Combined_Task_-_Null_Safety.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Type_System_and_Null_Safety-Combining_Safe_Call_and_Elvis_Operators.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Type_System_and_Null_Safety-Elvis_Operator.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Type_System_and_Null_Safety-Elvis_Operator_for_Throwing_Exceptions.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Type_System_and_Null_Safety-Non-Nullable_Types.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Type_System_and_Null_Safety-Not-Null_Assertion_Operator.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Type_System_and_Null_Safety-Nullable_Types.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Type_System_and_Null_Safety-Safe_Call_Chains.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Type_System_and_Null_Safety-Safe_Call_Operator.test'.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Tests in 'Lab_1._Kotlin_basics.Type_System_and_Null_Safety-Smart_Casts.test'.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;show.inlinked.gradle.project.popup&quot;: &quot;false&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.31033.145" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.31033.145" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5b883598-3213-47b1-a792-031650ebb877" name="Changes" comment="" />
+      <created>1774565741177</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774565741177</updated>
+      <workItem from="1774565743005" duration="14000" />
+      <workItem from="1774565758912" duration="25000" />
+      <workItem from="1774565788680" duration="91000" />
+      <workItem from="1774565934602" duration="266000" />
+      <workItem from="1774566220917" duration="3670000" />
+      <workItem from="1774612481797" duration="437000" />
+      <workItem from="1774628163650" duration="1637000" />
+      <workItem from="1774690746696" duration="2000" />
+      <workItem from="1774691797812" duration="2417000" />
+      <workItem from="1774694263907" duration="113000" />
+      <workItem from="1774793570681" duration="1275000" />
+      <workItem from="1774800836757" duration="16000" />
+      <workItem from="1774801025049" duration="4000" />
+      <workItem from="1774801170515" duration="86000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>
